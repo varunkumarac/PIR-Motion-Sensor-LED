@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Krishna p",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 115.8, "left": -0.6, "attrs": {} },
+    { "type": "wokwi-pir-motion-sensor", "id": "pir1", "top": -111.2, "left": 98.22, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -90, "left": 23, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -4.8,
+      "left": 18.65,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "led1:A", "r1:1", "green", [ "v0" ] ],
+    [ "pir1:VCC", "uno:5V", "red", [ "v96", "h-182.4", "v268.8", "h9.6" ] ],
+    [ "pir1:OUT", "uno:2", "blue", [ "v76.8", "h-0.14" ] ],
+    [ "r1:2", "uno:9", "green", [ "h124.8", "v66", "h-9.6" ] ],
+    [ "pir1:GND", "uno:GND.3", "black", [ "v105.6", "h-192.26", "v288", "h57.6" ] ],
+    [ "led1:C", "uno:GND.3", "black", [ "v144", "h-57.2", "v230.4", "h28.8" ] ]
+  ],
+  "dependencies": {}
+}
